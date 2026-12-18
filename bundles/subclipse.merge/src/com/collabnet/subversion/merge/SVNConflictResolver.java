@@ -64,7 +64,7 @@ public class SVNConflictResolver implements ISVNConflictResolver {
   private File workingTempFile;
   private File mergeTempFile;
   private File mergedFile;
-  private boolean wait = false;
+  private volatile boolean wait = false;
   private ConflictResolution applyToAllTextResolution;
   private ConflictResolution applyToAllBinaryResolution;
   private ConflictResolution applyToAllPropertyResolution;
